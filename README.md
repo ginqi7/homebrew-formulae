@@ -10,3 +10,4 @@ brew tap ginqi7/formulae
 - [wechat-cli](https://github.com/ginqi7/macos-wechat-cli)
 - [message-read](https://github.com/ginqi7/macos-message-read-cli)
 - [emacsq](https://github.com/ginqi7/emacsq-sh)
+- [eudic-server](https://github.com/ginqi7/eudic-server)
